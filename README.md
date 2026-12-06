@@ -10,7 +10,7 @@ Fill in the following information.
 - **Project Title:** Stratégie d'aversion au risques hebdomadaire sur le marché actions américain (S&P 500) : AE-MLP, Random Forest et XGBoost.
 - **Group Name:** 7
 - **Group Members:**  
-  - Student 1 – Chaher Abd...
+  - Student 1 – Chaher Abdelmoumen
   - Student 2 – Albert Davit 
   - Student 3 – Heloise 
   - Student 4 - Françoit Mo
