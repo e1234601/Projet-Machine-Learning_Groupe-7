@@ -279,6 +279,10 @@ Ces informations sont publiées avec retard, et les décalages évitent d’util
 📌 **Instructions:**  
 Explain how you solved the problem.
 
+Chaque semaine, les modèles prévoient la probabilité d'une hausse du S&P 500. Cette probabilité permet de fixer le niveau d'investissement entre 0 et 100 %, en tenant compte des règles de gestion du risque et d'une volatilité cible de 12 %.
+
+Les trois modèles (AE-MLP, Random Forest et XGBoost) sont comparés sur les mêmes données et avec les mêmes règles. Les tests respectent l'ordre chronologique pour éviter toute utilisation d'informations futures.
+
 ---
 
 ## Chosen Models
