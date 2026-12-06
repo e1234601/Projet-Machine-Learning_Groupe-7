@@ -340,18 +340,24 @@ Examples:
 Also explain **why these metrics are appropriate**.
 
 ✏️ **Describe your evaluation metrics**
+
 • Prédiction :
+
 – AUC : mesure si le modèle classe mieux les semaines de hausse que le hasard (0,50). Elle ne dépend pas du seuil.
+
 – Log-loss : mesure la qualité des probabilités, comparée à un prédicteur constant.
+
 – Accuracy : comparée à « toujours hausse », car les classes ne sont pas équilibrées. L’accuracy équilibrée sert à choisir le seuil.
 
 • Stratégie :
+
 – Sharpe, rendement et volatilité annualisés : performance ajustée du risque.
-– Drawdown maximal : la pire perte cumulée.
+
+– Drawdown maximal : la pire perte cumulée. 
+
 – Semaines de forte volatilité (20 % les plus agitées) et crises (2000-2002, 2008, Covid 2020) : pertes dans les périodes de stress.
 
-Pourquoi ces métriques : l’objectif est de maîtriser le risque, pas de battre le marché. On regarde donc à la fois la qualité de la prédiction et le comportement
-de la stratégie dans les mauvaises périodes.
+Pourquoi ces métriques : l’objectif est de maîtriser le risque, pas de battre le marché. On regarde donc à la fois la qualité de la prédiction et le comportement de la stratégie dans les mauvaises périodes.
 
 # 8. Project Structure
 
