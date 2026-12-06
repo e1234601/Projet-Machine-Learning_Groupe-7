@@ -299,6 +299,14 @@ Examples:
 
 ✏️ **List and describe the models used**
 
+- AE-MLP (réseau de neurones) : un autoencodeur réduit le nombre de variables (vol_abs et skew8). Les résultats sont ensuite utilisés par un réseau de neurones pour prévoir la probabilité d'une hausse.
+
+- Random Forest : utilise 300 arbres de décision pour faire ses prévisions à partir des 5 variables.
+
+- XGBoost : utilise plusieurs arbres de décision qui se corrigent progressivement pour améliorer les prévisions.
+
+- Régression logistique (porte macro) : utilise rec_flag et inv_curve pour évaluer si le contexte économique est favorable. Elle sert uniquement à contrôler le niveau de risque, et non à prévoir le marché.
+
 ---
 
 ## Modeling Strategy
