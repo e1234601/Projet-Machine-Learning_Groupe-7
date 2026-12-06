@@ -367,11 +367,17 @@ Explain how the repository is organized.
 
 If you added additional folders, explain them.
 Projet-Machine-Learning/
+
 ├── data/ # fichier de données (market_data.xlsx)
+
 ├── docs/ # présentation PowerPoint
+
 ├── notebooks/ # exploration des données, Random Forest, XGBoost
+
 ├── selected_approach/ # modèle principal : AE-MLP (Projet_ML_sklearn.ipynb)
+
 ├── src/ # dossier du projet de base
+
 ├── requirements.txt # dépendances Python
 
 # 9. Installation
