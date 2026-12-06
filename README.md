@@ -12,7 +12,7 @@ Fill in the following information.
 - **Group Members:**  
   - Student 1 – Chaher Abdelmoumen
   - Student 2 – Albert Davit 
-  - Student 3 – Heloise 
+  - Student 3 – Heloise David-Duplouich
   - Student 4 - Françoit Mo
   - Student 5 - Elora Munoz
 
