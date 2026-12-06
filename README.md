@@ -321,6 +321,33 @@ Explain:
 
 ✏️ **Explain your modeling strategy**
 
+- Choix des modèles :
+
+  L'AE-MLP reprend une approche basée sur un article de référence. Il réduit d'abord le nombre de variables avant de faire ses prévisions.
+
+  Random Forest et XGBoost sont des modèles à base d'arbres. Ils permettent de comparer des méthodes plus simples au réseau de neurones.
+
+-Les trois modèles utilisent les mêmes données pour faciliter la comparaison.
+- Modèles de référence (baseline) :
+- Pour la stratégie, les résultats sont comparés à un investissement à 100 % sur le marché et à une stratégie avec une volatilité cible de 12 %.
+- Pour les prévisions, des résultats de référence sont aussi calculés : une probabilité constante et une prédiction toujours à la hausse.
+
+  
+- Réglage des paramètres : oui, les paramètres sont testés avec plusieurs combinaisons pour trouver les meilleurs résultats. Le choix se fait à partir de la log-loss sur une première période de validation. Le seuil de décision est ensuite choisi sur une deuxième période.
+
+- Validation croisée : pas de validation classique, car elle mélangerait les données passées et futures. Nous utilisons une méthode walk-forward qui respecte l'ordre des dates. Les modèles sont entraînés sur au moins 5 ans de données, puis testés sur des périodes de 52 semaines. Deux périodes de validation servent à régler les paramètres et le seuil de décision.
+
+Le ratio de Sharpe est calculé uniquement sur les données de test. Il n'est pas utilisé pour entraîner les modèles.
+
+
+
+
+
+
+
+
+
+
 ---
 
 ## Evaluation Metrics
