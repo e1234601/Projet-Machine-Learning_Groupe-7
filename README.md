@@ -236,6 +236,13 @@ Examples:
 
 ✏️ **Describe any data quality issues here**
 
+Valeur manquantes : aucune dans les données de départ.
+Pas de doublon que ce soit en date ou en ligne. Les dates sont espacées de 7 jours.
+Concernant les perte de données, les 8 premières semaines sont retirées pour calculer la skew8.
+Il y a quelques valeurs qui sont très élevées en période de stress (pour Vol_abs,MOV,YSS). Elles sont conservées car elles reflètent les conditions réelles du marché.
+Pour la répartition des classes, les semaines de hausse sont légèrement plus nombreuses que celles de baisse.
+Et la fréquence des données sont mixtes. Même si certaines variables macroéconomique tel que le chômage (UN) sont publiées moins souvent.Elles sont donc décalées pour éviter d'utiliser des données qui n'étaient pas encore disponibles.
+
 ---
 
 # 6. Data Preprocessing
