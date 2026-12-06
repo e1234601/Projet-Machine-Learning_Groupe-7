@@ -387,11 +387,6 @@ Explain how to install project dependencies.
 
 Example:
 
-```bash
-pip install -r requirements.txt
-
-pip install -r requirements.txt
-
 Les notebooks s’ouvrent avec Jupyter (jupyter notebook). Ils lisent market_data.xlsx :
 placez le fichier à l’emplacement attendu par le notebook (voir la ligne
 pd.read_excel(...)).
