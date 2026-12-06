@@ -1,4 +1,4 @@
-# Stratégie d'aversion au risque sur les actions US : AE-MLP, Random Forest et XGBoost
+# Stratégie d'aversion au risque sur les actions américaines : AE-MLP, Random Forest et XGBoost
 
 
 ---
@@ -7,7 +7,7 @@
 
 Fill in the following information.
 
-- **Project Title:** Stratégie d'aversion au risques hebdomadaire sur le marché actions américain (S&P 500) : AE-MLP, Random Forest et XGBoost.
+- **Project Title:** Stratégie d'aversion au risques hebdomadaire sur le marché actions US: AE-MLP, Random Forest et XGBoost.
 - **Group Name:** 7
 - **Group Members:**  
   - Student 1 – Chaher Abdelmoumen
@@ -35,7 +35,7 @@ Include:
 
 ✏️ **Write your description below:**
 
-Ce projet vise à suivre chaque semaine le marché actions américain tout en limitant les risques. Trois modèles de machine learning estiment la probabilité d'une hausse du marché la semaine suivante. Selon leurs prévisions, le niveau d’investissement est ajusté entre 0 et 100 %.
+Ce projet vise à suivre chaque semaine le marché actions américaines tout en limitant les risques. Trois modèles de machine learning estiment la probabilité d'une hausse du marché la semaine suivante. Selon leurs prévisions, le niveau d’investissement est ajusté entre 0 et 100 %.
 
 L’objectif est de rester investi lorsque le marché est favorable et de réduire son exposition lorsque les risques augmentent. Le projet cherche aussi à savoir si les indicateurs de volatilité, d’asymétrie et de stress financier peuvent améliorer les décisions d’investissement et limiter les pertes en période de crise.
 
@@ -64,7 +64,7 @@ Example goals:
 
 ✏️ **Write your project goal below:**
 
-L'objectif est de créer une stratégie d'investissement sur le S&P 500 qui ajuste chaque semaine le niveau d'investissement selon les prévisions de trois modèles (AE-MLP, Random Forest et XGBoost).
+L'objectif est de créer une stratégie d'investissement sur les actions américaines qui ajuste chaque semaine le niveau d'investissement selon les prévisions de trois modèles (AE-MLP, Random Forest et XGBoost).
 
 Le but est de suivre le marché tout en limitant les pertes, notamment pendant les périodes de forte volatilité. La stratégie cherche à réduire le risque sans forcément obtenir un meilleur rendement que le marché.
 
@@ -165,7 +165,7 @@ Include:
 
 ✏️ **Write your explanation here**
 
-Le nom de la variable est y. Elle permet de déterminer le sens du rendement logarithmique du S&P500 la semaine suivante. Donc prédit à la fin de chaque semaine la probabilité que le marché monte la semaine d'après. Si y = 1 : le rendement de la semaine suivante est > 0 ( donc hausse). Si y = 0 : le rendement de la semaine suivante est < 0 ( donc baisse).
+Le nom de la variable est y. Elle permet de déterminer le sens du rendement logarithmique des actions américaines la semaine suivante. Donc prédit à la fin de chaque semaine la probabilité que le marché monte la semaine d'après. Si y = 1 : le rendement de la semaine suivante est > 0 ( donc hausse). Si y = 0 : le rendement de la semaine suivante est < 0 ( donc baisse).
 On remarque que les classes sont légèrement déséquilibrées. Plus de hausse que de baisse. Un modèle qui prédirait toujours « hausse » aurait donc déjà un taux de réussite supérieur à 50 %. C'est pourquoi on juge aussi les modèles avec l'AUC (référence 0,50) et la log-loss, pas seulement avec la précision.
 
 ---
@@ -279,7 +279,7 @@ Ces informations sont publiées avec retard, et les décalages évitent d’util
 📌 **Instructions:**  
 Explain how you solved the problem.
 
-Chaque semaine, les modèles prévoient la probabilité d'une hausse du S&P 500. Cette probabilité permet de fixer le niveau d'investissement entre 0 et 100 %, en tenant compte des règles de gestion du risque et d'une volatilité cible de 12 %.
+Chaque semaine, les modèles prévoient la probabilité d'une hausse des actions américaines. Cette probabilité permet de fixer le niveau d'investissement entre 0 et 100 %, en tenant compte des règles de gestion du risque et d'une volatilité cible de 12 %.
 
 Les trois modèles (AE-MLP, Random Forest et XGBoost) sont comparés sur les mêmes données et avec les mêmes règles. Les tests respectent l'ordre chronologique pour éviter toute utilisation d'informations futures.
 
