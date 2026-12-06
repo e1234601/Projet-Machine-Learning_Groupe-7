@@ -84,7 +84,7 @@ Specify:
 
 ✏️ **Fill in the following:**
 
-- **Task Type:**  Prévoir si le S&P 500 va monter ou baisser la semaine suivante. La probabilité obtenue permet ensuite d’ajuster le niveau d’investissement de la stratégie.
+- **Task Type:**  Prévoir si les actions américaines vont monter ou baisser la semaine suivante. La probabilité obtenue permet ensuite d’ajuster le niveau d’investissement de la stratégie.
 - **Input Variables:**  5 variables hebdomadaires, connues à la fin de la semaine "vol_abs" (valeur absolue du rendement hebdomadaire (volatilité réalisée)); "skew8" (asymétrie des rendements sur 8 semaines); "MOV" (volatilité implicite du marché obligataire) ; "Rho"(corrélation actions/obligations); "YSS" (risque systémique)
 PS : Porte macro utilise en plus le chômage (UN) et les taux 10 ans et 2 ans (Y10, Y02).
 - **Target Variable:**  "y" = 1 si le rendement logarithmique de la semaine suivante est positif, 0 sinon (58,1 % de semaines à la hausse).
