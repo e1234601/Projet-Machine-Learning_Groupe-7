@@ -254,8 +254,18 @@ Examples:
 For each step briefly explain **why it was necessary**.
 
 ✏️ **Describe your preprocessing steps here**
-
----
+1. Chargement et tri chronologique : lecture de la feuille US, tri par date et suppression des espaces dans les noms de colonnes. l’ordre du temps doit être strict (pour ne jamais utiliser le futur) et certains noms de colonnes contiennent des espaces.
+2. Rendement logarithmique : mkt_ret = différence du log de _MKT.on travaille sur des variations de prix comparables dans le temps, pas sur le niveau de l’indice.
+3. Création de vol_abs et skew8 : valeur absolue du rendement, et asymétrie des rendements sur 8 semaines glissantes. Le but est de mesurer l’agitation récente et le risque de baisse brutale.
+4. Suppression des premières semaines : les 8 premières lignes sont retirées (1 936 lignes, puis 1 928). En effet le skew8 ne peut pas être calculée avant d’avoir 8 semaines de rendements.
+5. Variables de la porte macro :
+– rec_flag : le chômage UN dépasse sa moyenne sur 26 semaines de plus de 0,003, décalé de 5 semaines.
+– inv_curve : Y10 − Y02 < 0, décalé d’une semaine.
+– Les valeurs manquantes créées par les décalages sont remplacées par 0.
+Ces informations sont publiées avec retard, et les décalages évitent d’utiliser une donnée pas encore connue.
+6. MOV, Rho, YSS sans décalage: on suppose ces séries de marché connues à la clôture de la semaine. C’est une hypothèse, discutée dans les limites.
+7. Standardisation (AE-MLP seulement) : StandardScaler ajusté sur la période d’entraînement uniquement car les variables ont des échelles très différentes (MOV autour de 94, vol_abs autour de 0,016), et un ajustement limité à l’entraînement évite toute fuite d’information. Random Forest et XGBoost utilisent les valeurs brutes, car les arbres n’ont pas besoin de standardisation.
+8. Cible : y = 1 si le rendement de la semaine suivante est positif, 0 sinon. Aucune imputation, aucun encodage de variable catégorielle et aucune suppression de doublons n’ont été nécessaires : le fichier est complet et entièrement numérique.
 
 # 7. Modeling Approach
 
